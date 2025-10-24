@@ -1,0 +1,129 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.uno,
+.relleno {
+    background-color: gray;
+    color: black;
+}
+
+.dos {
+    background-color: black;
+    color: white;
+}
+
+.uno,
+.dos,
+.relleno,
+.text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40px;
+}
+
+.barra img {
+    height: 30px;
+    width: 30px;
+    padding-left: 15px;
+}
+
+.barra ul,
+.text ul {
+    display: flex;
+    gap: 30px;
+    padding-right: 15px;
+}
+
+.barra li,
+.barra a,
+.text li {
+    color: rgb(255, 255, 255);
+    list-style: none;
+    text-decoration: none;
+    transition: .5s ease-out;
+}
+
+.li{
+    border-radius: 7px;
+    border: 1px solid rgb(0, 225, 255);
+    box-shadow: 0px 4px 8px rgba(0, 225, 255, 0.5);
+    padding-right: 2px;
+    padding-left: 2px;
+    transition: .5s ease-out;
+}
+
+.li a{
+    color: rgb(0, 225, 255);
+}
+.li:hover{
+    transform: scale(1.1);
+}
+.text a {
+    color: black;
+    text-decoration: none;
+}
+
+.barra a:hover {
+    color: blue;
+}
+
+.buscar input {
+    border-radius: 15px;
+    border: 1px solid black;
+}
+
+.buscar {
+    gap: 10px;
+    padding-right: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.fotos {
+    display: flex;
+    height: 350px;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.fotos img {
+    height: 350px;
+}
+
+.text2 {
+    margin-left: 130px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    font-size: 13px;
+}
+
+h3 {
+    padding-left: 15px;
+}
+
+.comprar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text2 button{
+    margin-right: 40px;
+    background-color: rgb(0, 174, 255);
+    color: rgb(0, 0, 0);
+    padding: 5px;
+    border-radius: 7px;
+    border: 1px solid rgb(0, 174, 255);
+    box-shadow: 0px 4px 8px rgba(0,0,0, 0.5);
+    transition: 0.5s ease-out;
+}
+
+.text2 button:hover{
+    transform: scale(1.1);
+    background-color: rgb(0, 225, 255);
+}

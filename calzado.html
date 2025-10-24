@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="calzado.css">
+    <link rel="stylesheet" href="mens.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calzado-Hombre</title>
+</head>
+<body>
+        <nav class="barra">
+        <div class="uno">
+            <div class="logo">
+                <img src="jordan.png" alt="logo">
+            </div>
+            <div class="basico">
+                <ul>
+                    <li><a href="#">Registate</a></li>
+                    <li><a href="#">Eventos</a></li>
+                    <li><a href="#">Ayuda</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="dos">
+            <div class="logo">
+                <img src="nike.png" alt="logo">
+            </div>
+            <div class="contenido">
+                <ul>
+                    <li><a href="index.html">Novedades</a></li>
+                    <li class="li"><a href="#">Hombre</a></li>
+                    <li><a href="#">Mujer</a></li>
+                    <li><a href="#">Niño</a></li>
+                    <li><a href="#">Niña</a></li>
+                    <li><a href="#">Descuentos </a></li>
+                </ul>
+            </div>
+            <div class="buscar">
+                <input type="text" placeholder="  Buscar Productos">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#e3e3e3">
+                    <path
+                        d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#e3e3e3">
+                    <path
+                        d="M240-80q-33 0-56.5-23.5T160-160v-480q0-33 23.5-56.5T240-720h80q0-66 47-113t113-47q66 0 113 47t47 113h80q33 0 56.5 23.5T800-640v480q0 33-23.5 56.5T720-80H240Zm0-80h480v-480h-80v80q0 17-11.5 28.5T600-520q-17 0-28.5-11.5T560-560v-80H400v80q0 17-11.5 28.5T360-520q-17 0-28.5-11.5T320-560v-80h-80v480Zm160-560h160q0-33-23.5-56.5T480-800q-33 0-56.5 23.5T400-720ZM240-160v-480 480Z" />
+                </svg>
+            </div>
+        </div>
+
+        <div class="relleno"></div>
+    </nav>
+
+    <section class="calzado">
+          <nav class="ruta">
+        <a href="#">Home</a> / 
+        <a href="#">Hombre</a> / 
+        <span>Calzado</span>
+    </nav>
+
+    <main class="contenedor">
+        <!-- Panel lateral -->
+        <aside class="filtros">
+            <h2>Calzado (477)</h2>
+
+            <div class="filtro">
+                <h3>Sub-Categoría</h3>
+                <label><input type="checkbox"> Guayos</label>
+                <label><input type="checkbox"> Sandalias y Chanclas</label>
+                <label><input type="checkbox"> Tenis</label>
+            </div>
+
+            <div class="filtro">
+                <h3>Deporte</h3>
+                <label><input type="checkbox"> Basquetbol</label>
+                <label><input type="checkbox"> Casual</label>
+                <label><input type="checkbox"> Correr</label>
+            </div>
+        </aside>
+
+        <!-- Zona de productos -->
+        <section class="productos">
+            <div class="controles">
+                <button class="boton-filtro">Ocultar filtros</button>
+                <select class="ordenar">
+                    <option>Ordenar por</option>
+                    <option>Precio menor a mayor</option>
+                    <option>Precio mayor a menor</option>
+                </select>
+            </div>
+
+            <div class="lista-productos">
+                <article class="tarjeta">
+                    <img src="low.webp" alt="Nike Phantom 6 Low Club">
+                    <p class="nuevo">Lo más nuevo</p>
+                    <h4>Nike Phantom 6 Low Club</h4>
+                    <p class="descripcion">Guayos de fútbol para pasto sintético</p>
+                    <p class="precio">$ 384.950</p>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="images.jpg" alt="Nike Phantom 6 High Club">
+                    <p class="ada-nuevo">Lo más nuevo</p>
+                    <h4>Nike Phantom 6 High Club</h4>
+                    <p class="descripcion">Guayos de fútbol para pasto sintético</p>
+                    <p class="precio">$ 599.950</p>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="grand.webp" alt="Nike Grandstand 2">
+                    <p class="ada-nuevo">Lo más nuevo</p>
+                    <h4>Nike Grandstand 2</h4>
+                    <p class="descripcion">Calzado para hombre</p>
+                    <p class="precio">$ 459.950</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    </section>
+</body>
+</html>
